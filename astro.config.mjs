@@ -9,7 +9,7 @@ import mdx from "@astrojs/mdx";
 
 export default defineConfig({
   vite: {
-    plugins: [tailwindcss("@tailwindcss/line-clamp")],
+    plugins: [tailwindcss()],
   },
 
   markdown: {

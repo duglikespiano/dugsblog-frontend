@@ -1,4 +1,4 @@
-import { z } from "astro:schema";
+import { z } from "astro/zod";
 import type { CollectionEntry } from "astro:content";
 export type Post = CollectionEntry<"enPosts">;
 export type Posts = Post[];
