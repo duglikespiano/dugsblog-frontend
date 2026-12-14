@@ -879,7 +879,7 @@ export const askPasswordModal = {
   en: {
     password: "Please input password",
     confirm: "Confirm",
-    cancel: "Cancle",
+    cancel: "Cancel",
   },
   ko: {
     password: "비밀번호를 입력해주세요",
